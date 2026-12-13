@@ -1,0 +1,7 @@
+project_id = "YOUR_SUPABASE_PROJECT_REF"
+[functions.create-payment]
+verify_jwt = true
+[functions.payment-status]
+verify_jwt = true
+[functions.paystack-webhook]
+verify_jwt = false
